@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CreatiVibe</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: url('image_/ESP_4595_LR.jpg') no-repeat center center/cover ;
+        height: 100vh;
+        color: white;
+        position: relative;
+    }
+
+    .overlay {
+        background-color: rgba(0, 0, 0, 0.6);
+        height: 100%;
+        width: 100%;
+        position: absolute;
+        top: 0;
+        left: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .navbar-brand {
+        font-weight: bold;
+        color: #ff6600 !important;
+    }
+
+    .hero-section {
+        position: relative;
+        z-index: 2;
+        padding: 120px 0;
+    }
+
+    .hero-section h1 {
+        font-weight: bold;
+        color: #ff6600;
+    }
+
+    .btn-orange {
+        background-color: #ff6600;
+        color: white;
+        font-weight: bold;
+    }
+
+    .feature-box {
+        background: rgba(0, 0, 0, 0.3);
+        border-radius: 10px;
+        padding: 10px;
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    .feature-box h5 {
+        color: white;
+        font-weight: bold;
+
+    }
+
+    .feature-box p {
+        color: #ddd;
+        font-size: 14px;
+        
+    }
+    .nemo{
+        align-items: center;
+    }
+    .card ul {
+        list-style: none; 
+        padding: 0;
+}
+
+    .card li {
+        margin: 8px 0;
+        position: relative;
+        padding-left: 25px; 
+}
+
+    .card li::before {
+        content: "✔";
+        color: orange;
+        position: absolute;
+        left: 0;
+}
+svg {
+    width: 40px;
+    height:40px;
+}
+.card svg {
+    width: 25px;
+    height: 25px;
+    margin-right: 4px;
+}
+
+
+
+</style>
+</head>
+<body>
+
+<!-- Overlay -->
+<div class="overlay"></div>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-transparent position-relative z-2">
+    <div class="container">
+        <a class="navbar-brand" href="#">CreatiVibe</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+                data-bs-target="#navbarNav" aria-controls="navbarNav" 
+                aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link text-white" href="#">About</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="#">Services</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="#">Offers</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="#">Contact Us</a></li>
+        </ul>
+        <a href="#" class="btn btn-orange ms-3">Join Us Today</a>
+    </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero-section text-center text-lg-start container">
+    <div class="row">
+        <div class="col-lg-8">
+            <h1>Empowering creativity, connections, and driving success–step into a world where your ideas thrive.</h1>
+            <p class="mt-3">
+                At <span class="text-warning fw-bold">CREATIVIBE</span>, we provide not just a place to work, 
+                but a place to flourish. And innovation meets collaboration in a dynamic workspace designed 
+                for the modern professional.
+            </p>
+            <a href="#" class="btn btn-orange mt-3">Join Us Today</a>
+    </div>
+    </div>
+    <section class="container d-flex justify-content-center gap-4 mt-5">
+    <div class="feature-box col-md-3">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 492 492" style="enable-background:new 0 0 200" xml:space="preserve"><path style="fill-rule:evenodd;clip-rule:evenodd;fill:#ffff" d="M321.308 294.864c5.352 5.328 9.456 12.144 15.792 8.832a32.612 32.612 0 0 0 7.32-5.256c3.744-3.576 8.256-9.528 4.656-14.28-12.456-11.976-36.384-32.112-36.456-32.16l7.56-8.568c.024.024 5.16 4.536 11.832 10.824 8.688 8.208 20.856 16.2 26.736 24.408 3.312 4.608 2.616 12.744.864 17.52-1.392 3.84-4.104 7.464-7.32 10.536-3.024 2.904-6.6 5.4-9.96 7.128-3.384 1.752-6.792 2.76-9.696 2.784-.096.456-.216.936-.336 1.392-.96 3.24-3.024 6.072-5.616 8.4-2.328 2.088-5.136 3.816-7.944 5.064-3.072 1.344-6.288 2.112-9.168 2.16a15.617 15.617 0 0 1-.552 2.76c-.96 3.24-3.024 6.072-5.616 8.4-2.328 2.088-5.136 3.816-7.944 5.064-4.128 1.824-8.544 2.568-12 1.968-.12 1.224-.36 2.4-.696 3.504v.024a17.556 17.556 0 0 1-14.376 12.288c-3.96.552-8.16-.24-11.904-2.688-1.032-.672-2.16-1.536-3.48-2.592l-.744-.576-11.16-8.616 6.96-9.024 11.16 8.616.744.576c1.032.792 1.896 1.488 2.784 2.04a5.95 5.95 0 0 0 4.08.96 6.196 6.196 0 0 0 3.072-1.392 6.136 6.136 0 0 0 1.92-2.904c.456-1.56.384-3.504-.456-5.76-9.528-13.296-29.448-29.424-29.496-29.472l7.2-8.856c.048.024 8.112 6.576 16.752 15.024 2.304 2.256 4.848 4.752 7.512 7.128.48.432.984.864 1.464 1.296.096.096.216.192.312.288.624.552 1.248 1.128 1.872 1.704 2.112 1.896 4.2 3.816 6.384 5.496 2.592 1.848 2.544 2.232 5.496 1.344.624-.192 1.296-.528 2.016-.84 1.776-.768 3.504-1.848 4.896-3.096 1.128-1.032 1.992-2.112 2.304-3.168.24-.84.072-1.848-.744-2.976-9.576-13.32-35.904-36.456-35.976-36.528l7.56-8.568c.048.048 14.688 12.912 26.616 25.488 3.24 3.192 8.064 7.56 11.544 10.272 1.272.912 2.16 2.088 4.08 1.416a45.566 45.566 0 0 0 3-1.2c1.776-.768 3.504-1.848 4.896-3.096 1.128-1.008 1.992-2.112 2.304-3.168.24-.84.072-1.848-.744-3-9.576-13.32-35.904-36.456-35.976-36.528l7.56-8.568c.024 0 16.848 14.808 29.112 28.176z"/><path style="fill-rule:evenodd;clip-rule:evenodd;fill:#ffff" d="M429.02 254.424 393.692 129.72l-1.536-5.448-5.448 1.488-45.216 12.408-5.568 1.536 1.56 5.52 2.136 7.536c-21.696 1.968-42.84-2.664-62.568-6.96-39.264-8.568-73.296-15.984-99.576 25.896-7.104 11.352-14.856 24.84-16.656 35.16-2.472 14.04 3.024 23.04 25.248 18.96 13.656-2.496 22.08-9.36 29.928-15.768 8.88-7.248 16.872-13.752 32.376-9.144 8.136 3.36 8.88 3.672 15.24 9.024 21.144 17.736 71.4 61.536 72 62.04l10.416 9.168 2.904 2.544 3.432-1.752 20.88-10.608 1.272 4.488 5.472-1.56 45.096-12.768 5.496-1.56-1.56-5.496zm-78.384 15.552-7.512-6.6h-.024c-.144-.12-51.624-45-72.192-62.232-7.704-6.456-8.568-6.816-18.36-10.872l-.24-.096-.528-.192c-21.36-6.456-31.608 1.92-42.984 11.208-6.768 5.52-13.992 11.424-24.768 13.392-10.08 1.848-12.768-1.032-11.928-5.784 1.488-8.472 8.544-20.664 15.048-31.056v-.024c21.96-35.064 52.392-28.44 87.48-20.784 21.192 4.608 43.944 9.576 68.16 6.936l27.264 96.24-19.416 9.864zm31.728-8.28L350.06 147.625l34.2-9.384 32.232 113.784-34.128 9.671z"/><path style="fill-rule:evenodd;clip-rule:evenodd;fill:#fff" d="m155.013 145.2-2.28 8.016c10.224.216 29.592.048 45.72-3.6l2.496 11.136c-18.96 4.296-41.808 4.104-51.408 3.792l-25.488 89.976c9.672 3.048 27.888 10.968 29.352 27.72l-11.4.984c-.888-10.152-13.728-15.504-21.072-17.76l-1.368 4.824-1.56 5.496-5.472-1.56-45.096-12.768-5.496-1.56 1.56-5.472L98.829 129.72l1.536-5.448 5.448 1.488 45.216 12.408 5.568 1.536-1.584 5.496zm-44.856 116.496 32.304-114.072-34.2-9.384-32.232 113.784 34.128 9.672z"/><path style="fill-rule:evenodd;clip-rule:evenodd;fill:#fff" d="M240.764 336.672c-1.104-.816-2.448-1.08-3.744-.888s-2.496.864-3.312 1.944l-8.832 11.976h.024a5.047 5.047 0 0 0-.912 3.744 5.067 5.067 0 0 0 1.944 3.288l.168.144c1.056.72 2.352.96 3.576.768a5.062 5.062 0 0 0 3.312-1.944l8.856-12c.816-1.104 1.08-2.448.888-3.744-.216-1.272-.888-2.472-1.968-3.288zm-64.343-70.392a19.03 19.03 0 0 1 7.536 12.504 18.785 18.785 0 0 1-.096 6.24 19.847 19.847 0 0 1 6.024-1.92c5.016-.744 10.296.384 14.688 3.624v.024a19.614 19.614 0 0 1 7.824 12.984c.312 1.992.288 4.032-.024 6.048.6-.144 1.176-.264 1.776-.36 4.536-.672 9.336.36 13.296 3.288l.288.24a17.945 17.945 0 0 1 6.816 11.52c.216 1.368.264 2.76.144 4.152.216-.048.408-.072.624-.096a16.413 16.413 0 0 1 12.192 3.024 16.37 16.37 0 0 1 6.504 10.776 16.324 16.324 0 0 1-3.048 12.192l-8.856 12a16.37 16.37 0 0 1-10.776 6.504c-4.128.624-8.52-.336-12.192-3.024v.024a16.402 16.402 0 0 1-6.504-10.8c-.072-.48-.12-.96-.144-1.44-1.008.336-2.04.6-3.072.744-4.512.672-9.312-.36-13.296-3.312s-6.408-7.224-7.08-11.736a15.106 15.106 0 0 1-.192-2.76 19.995 19.995 0 0 1-4.68 1.32c-5.016.744-10.296-.384-14.688-3.624a19.757 19.757 0 0 1-7.824-13.008 19.227 19.227 0 0 1 .312-7.488 19.06 19.06 0 0 1-4.968 1.464c-4.824.72-9.912-.384-14.136-3.48-4.224-3.12-6.816-7.68-7.536-12.504s.384-9.912 3.48-14.136h.024l10.992-14.904a18.942 18.942 0 0 1 12.48-7.536c4.776-.768 9.864.336 14.112 3.456zm-3.768 14.184a7.582 7.582 0 0 0-2.976-4.992v-.024c-1.68-1.224-3.72-1.656-5.688-1.368-1.968.288-3.792 1.32-5.016 2.976l-10.992 14.88h.024c-1.248 1.68-1.68 3.744-1.392 5.688a7.582 7.582 0 0 0 2.976 4.992c1.68 1.248 3.744 1.68 5.688 1.392s3.768-1.32 4.992-2.976h.024l10.992-14.88h-.024a7.75 7.75 0 0 0 1.392-5.688zm28.439 20.952c-.312-2.136-1.44-4.152-3.264-5.496v.024c-1.848-1.368-4.104-1.848-6.24-1.536-2.16.336-4.152 1.44-5.52 3.264l-11.616 15.744c-1.344 1.848-1.824 4.104-1.512 6.24a8.365 8.365 0 0 0 3.264 5.496c1.848 1.368 4.104 1.848 6.24 1.536a8.36 8.36 0 0 0 5.52-3.264l11.616-15.744c1.368-1.848 1.848-4.104 1.512-6.264zm22.152 20.736c-.24-1.68-1.104-3.24-2.52-4.272v.024a6.468 6.468 0 0 0-4.848-1.176c-1.656.24-3.216 1.104-4.248 2.544l-.192.24-9.888 13.416v.024c-1.056 1.416-1.416 3.168-1.152 4.824.264 1.68 1.128 3.24 2.544 4.272 1.416 1.056 3.168 1.416 4.848 1.152 1.68-.264 3.24-1.128 4.272-2.544L222.141 327a6.704 6.704 0 0 0 1.103-4.848z"/></svg>
+        <br>
+        <br>
+        <h5>Comprehensive Support</h5>
+        <p>24/7 Access to the Heart of Collaboration</p>
+    </div>
+    <div class="feature-box col-md-3">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-wifi" viewBox="0 0 16 16">
+        <path d="M15.384 6.115a.485.485 0 0 0-.047-.736A12.44 12.44 0 0 0 8 3C5.259 3 2.723 3.882.663 5.379a.485.485 0 0 0-.048.736.52.52 0 0 0 .668.05A11.45 11.45 0 0 1 8 4c2.507 0 4.827.802 6.716 2.164.205.148.49.13.668-.049"/>
+        <path d="M13.229 8.271a.482.482 0 0 0-.063-.745A9.46 9.46 0 0 0 8 6c-1.905 0-3.68.56-5.166 1.526a.48.48 0 0 0-.063.745.525.525 0 0 0 .652.065A8.46 8.46 0 0 1 8 7a8.46 8.46 0 0 1 4.576 1.336c.206.132.48.108.653-.065m-2.183 2.183c.226-.226.185-.605-.1-.75A6.5 6.5 0 0 0 8 9c-1.06 0-2.062.254-2.946.704-.285.145-.326.524-.1.75l.015.015c.16.16.407.19.611.09A5.5 5.5 0 0 1 8 10c.868 0 1.69.201 2.42.56.203.1.45.07.61-.091zM9.06 12.44c.196-.196.198-.52-.04-.66A2 2 0 0 0 8 11.5a2 2 0 0 0-1.02.28c-.238.14-.236.464-.04.66l.706.706a.5.5 0 0 0 .707 0l.707-.707z"/>
+        </svg>
+        <br>
+        <br>
+        <h5>Speed Internet</h5>
+        <p>High-Speed Internet & State-of-the-Art Facilities</p>
+    </div>
+    <div class="feature-box col-md-3">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-file-earmark-check" viewBox="0 0 16 16">
+        <path d="M10.854 7.854a.5.5 0 0 0-.708-.708L7.5 9.793 6.354 8.646a.5.5 0 1 0-.708.708l1.5 1.5a.5.5 0 0 0 .708 0z"/>
+        <path d="M14 14V4.5L9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2M9.5 3A1.5 1.5 0 0 0 11 4.5h2V14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1h5.5z"/>
+        </svg>
+        <br>
+        <br>
+
+        <h5>Membership</h5>
+        <p>Flexible Membership Plans to Suit Your Needs</p>
+    </div>
+</section>
+</section>
+<section>
+    <div class="num">
+    <h2 class=" text  text-center text-warning " >From dedicated desks to private offices,find the space that fits your work style</h2>
+</div>
+</section>
+
+<br>
+<br>
+<br>
+<section class="member" style="background-color :#f3f4f5;">
+    <h1 class="text text-center" style="color: #ff6600;">Memberships Plan</h1>
+    <h4 class="text text-center text-dark">Access to a shared workspace where members can choose any available desk</h4>
+    <div class="container my-5">
+<div class="row justify-content-center g-4">
+    <div class="col-md-4">
+    <div class="card h-100 shadow">
+        <div class="card-body">
+            <h2 class="text-center text-dark">Hot Desk Membership</h2>
+            <p class="text-center text-secondary">
+            Access to a shared workspace where members can choose any available desk
+            </p>
+
+        <div class="d-flex align-items-center gap-2 my-3">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"class="bi bi-clock-history" viewBox="0 0 16 16">
+                <path d="M8.515 1.019A7 7 0 0 0 8 1V0a8 8 0 0 1 .589.022zm2.004.45a7 7 0 0 0-.985-.299l.219-.976q.576.129 1.126.342zm1.37.71a7 7 0 0 0-.439-.27l.493-.87a8 8 0 0 1 .979.654l-.615.789a7 7 0 0 0-.418-.302zm1.834 1.79a7 7 0 0 0-.653-.796l.724-.69q.406.429.747.91zm.744 1.352a7 7 0 0 0-.214-.468l.893-.45a8 8 0 0 1 .45 1.088l-.95.313a7 7 0 0 0-.179-.483m.53 2.507a7 7 0 0 0-.1-1.025l.985-.17q.1.58.116 1.17zm-.131 1.538q.05-.254.081-.51l.993.123a8 8 0 0 1-.23 1.155l-.964-.267q.069-.247.12-.501m-.952 2.379q.276-.436.486-.908l.914.405q-.24.54-.555 1.038zm-.964 1.205q.183-.183.35-.378l.758.653a8 8 0 0 1-.401.432z" />
+                <path d="M8 1a7 7 0 1 0 4.95 11.95l.707.707A8.001 8.001 0 1 1 8 0z" />
+                <path d="M7.5 3a.5.5 0 0 1 .5.5v5.21l3.248 1.856a.5.5 0 0 1-.496.868l-3.5-2A.5.5 0 0 1 7 9V3.5a.5.5 0 0 1 .5-.5" />
+            </svg>
+            <p class="mb-0">Access Hours :
+                <span style="color: #ff6600;">Monday to Friday, 9 AM - 5 PM</span>
+            </p>
+        </div>
+
+        <ul>
+            <li>High-speed Wi-Fi</li>
+            <li>Access to communal areas (kitchen, lounge)</li>
+            <li>Printing and copy services</li>
+            <li>Networking events and workshops</li>
+        </ul>
+        <br>
+        <h5 class="text-center mt-3" style="color:#ff6600;">
+            Price: 200$ <span class="text-secondary">/month</span>
+        </h5>
+        </div>
+    </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card h-100 shadow">
+            <div class="card-body">
+            <h2 class="text-center text-dark">Dedicated Desk Membership</h2>
+            <p class="text-center text-secondary">
+                A personal desk in a shared office space reserved for the member
+            </p>
+
+        <div class="d-flex align-items-center gap-2 my-3">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"class="bi bi-clock-history" viewBox="0 0 16 16">
+            <path d="M8.515 1.019A7 7 0 0 0 8 1V0a8 8 0 0 1 .589.022zm2.004.45a7 7 0 0 0-.985-.299l.219-.976q.576.129 1.126.342zm1.37.71a7 7 0 0 0-.439-.27l.493-.87a8 8 0 0 1 .979.654l-.615.789a7 7 0 0 0-.418-.302zm1.834 1.79a7 7 0 0 0-.653-.796l.724-.69q.406.429.747.91zm.744 1.352a7 7 0 0 0-.214-.468l.893-.45a8 8 0 0 1 .45 1.088l-.95.313a7 7 0 0 0-.179-.483m.53 2.507a7 7 0 0 0-.1-1.025l.985-.17q.1.58.116 1.17zm-.131 1.538q.05-.254.081-.51l.993.123a8 8 0 0 1-.23 1.155l-.964-.267q.069-.247.12-.501m-.952 2.379q.276-.436.486-.908l.914.405q-.24.54-.555 1.038zm-.964 1.205q.183-.183.35-.378l.758.653a8 8 0 0 1-.401.432z" />
+            <path d="M8 1a7 7 0 1 0 4.95 11.95l.707.707A8.001 8.001 0 1 1 8 0z" />
+            <path d="M7.5 3a.5.5 0 0 1 .5.5v5.21l3.248 1.856a.5.5 0 0 1-.496.868l-3.5-2A.5.5 0 0 1 7 9V3.5a.5.5 0 0 1 .5-.5" />
+            </svg>
+            <p class="mb-0">Access Hours :
+                <span style="color: #ff6600;">24/7 access</span>
+            </p>
+        </div>
+
+        <ul>
+            <li>High-speed Wi-Fi</li>
+            <li>Personal storage and space for your belongings</li>
+            <li>Access to meeting rooms (limited hours)</li>
+            <li>Invitation to exclusive member events</li>
+        </ul>
+        <br>
+        <h5 class="text-center mt-3" style="color:#ff6600;">
+            Price: 350$ <span class="text-secondary">/month</span>
+        </h5>
+        </div>
+    </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card h-100 shadow">
+        <div class="card-body">
+            <h2 class="text-center text-dark">Corporate Membership</h2>
+            <p class="text-center text-secondary">
+                Tailored for business that want to provide coworking access to multiple employees
+            </p>
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"class="bi bi-clock-history" viewBox="0 0 16 16">
+            <path d="M8.515 1.019A7 7 0 0 0 8 1V0a8 8 0 0 1 .589.022zm2.004.45a7 7 0 0 0-.985-.299l.219-.976q.576.129 1.126.342zm1.37.71a7 7 0 0 0-.439-.27l.493-.87a8 8 0 0 1 .979.654l-.615.789a7 7 0 0 0-.418-.302zm1.834 1.79a7 7 0 0 0-.653-.796l.724-.69q.406.429.747.91zm.744 1.352a7 7 0 0 0-.214-.468l.893-.45a8 8 0 0 1 .45 1.088l-.95.313a7 7 0 0 0-.179-.483m.53 2.507a7 7 0 0 0-.1-1.025l.985-.17q.1.58.116 1.17zm-.131 1.538q.05-.254.081-.51l.993.123a8 8 0 0 1-.23 1.155l-.964-.267q.069-.247.12-.501m-.952 2.379q.276-.436.486-.908l.914.405q-.24.54-.555 1.038zm-.964 1.205q.183-.183.35-.378l.758.653a8 8 0 0 1-.401.432z" />
+            <path d="M8 1a7 7 0 1 0 4.95 11.95l.707.707A8.001 8.001 0 1 1 8 0z" />
+            <path d="M7.5 3a.5.5 0 0 1 .5.5v5.21l3.248 1.856a.5.5 0 0 1-.496.868l-3.5-2A.5.5 0 0 1 7 9V3.5a.5.5 0 0 1 .5-.5" />
+            </svg>
+            <p class="mb-0">Access Hours :
+                    <span style="color: #ff6600;">24/7 access</span>
+            </p>
+        </div>
+        <ul>
+            <li>Dedicated account manager</li>
+            <li>Access to communal areas (kitchen, lounge)</li>
+            <li>Flexible desk arrangements</li>
+            <li>Access to meeting rooms and events spaces </li>
+        </ul>
+            <h5 class="text-center mt-3" style="color:#ff6600;">
+                Price: 1200$ <span class="text-secondary">/month</span>
+            </h5>
+</div>
+</div>
+</div>
+<br>
+<br>
+<br>
+<br>
+<br>
+<div class="imge">
+    <h1 class="text-center" style="color: #ff6600;">Gallery</h1>
+<br>
+<br>
+<div style="display:flex; justify-content:center; gap:30px;">
+    <img src="image_/job1.jpg" alt="صورة 1" style="width:300px;">
+    <img src="image_/job2.jpg" alt="صورة 2" style="width:300px;">
+    <img src="image_/job3.jpg" alt="صورة 3" style="width:300px;">
+</div>
+<br>
+<br>
+<br>
+<br>
+</div>
+</div>
+</section>
+<section class="defin">
+    <h2 class="text text-center" style="color: #ff6600">About Us</h2>
+    <div style="display: flex; align-items: flex-center; gap: 20px;">
+        <img src="image_/work.jpg" style="width: 400px;">
+        <br>
+    <div>
+        <br>
+        <br>
+        <h2 class="text text-black text-md-start">Mission Statement</h2>
+        <p class="text text-black"style="front-size:40px;">
+            Norem ipsum dolor sit amet, consectetur adipiscing elit.<br>
+            Nunc vulputate libero et velit interdum, ac aliquet adio mattis.
+        </p>
+        <h2 class="text text-black text-md-start">Story/Background:</h2>
+        <p class="text text-black"style="front-size:40px;">
+            Jorem ipsum dolor sit amet, consectetur adipiscing elit. <br>
+            Nunc vulputate libero et velit interdum, ac aliquet odio mattis.
+        </p>
+        <h2 class="text text-black text-md-start">Our Team:</h2>
+        <p class="text text-black"style="front-size:40px;">
+            Jorem ipsum dolor sit amet, consectetur adipiscing elit.<br>
+            Nunc vulputate libero et velit interdum, ac aliquet odio mattis
+        </p>
+    </div>
+</div>
+</section>
+<br>
+<br>
+<br>
+
+<section class="review">
+    <h2 class="text text-center"style="color: #ff6600;">Our Client's Reviews</h2>
+    <div class="container my-5">
+<div class="row justify-content-start">
+    <div class="col-md-4">
+        <div class="card p-3">
+        <h5 class="card-title">Yasmin Harry</h5>
+        <div class="stars mb-2">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.0.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill="#FFD43B" d="M341.5 45.1C337.4 37.1 329.1 32 320.1 32C311.1 32 302.8 37.1 298.7 45.1L225.1 189.3L65.2 214.7C56.3 216.1 48.9 222.4 46.1 231C43.3 239.6 45.6 249 51.9 255.4L166.3 369.9L141.1 529.8C139.7 538.7 143.4 547.7 150.7 553C158 558.3 167.6 559.1 175.7 555L320.1 481.6L464.4 555C472.4 559.1 482.1 558.3 489.4 553C496.7 547.7 500.4 538.8 499 529.8L473.7 369.9L588.1 255.4C594.5 249 596.7 239.6 593.9 231C591.1 222.4 583.8 216.1 574.8 214.7L415 189.3L341.5 45.1z"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.0.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill="#FFD43B" d="M341.5 45.1C337.4 37.1 329.1 32 320.1 32C311.1 32 302.8 37.1 298.7 45.1L225.1 189.3L65.2 214.7C56.3 216.1 48.9 222.4 46.1 231C43.3 239.6 45.6 249 51.9 255.4L166.3 369.9L141.1 529.8C139.7 538.7 143.4 547.7 150.7 553C158 558.3 167.6 559.1 175.7 555L320.1 481.6L464.4 555C472.4 559.1 482.1 558.3 489.4 553C496.7 547.7 500.4 538.8 499 529.8L473.7 369.9L588.1 255.4C594.5 249 596.7 239.6 593.9 231C591.1 222.4 583.8 216.1 574.8 214.7L415 189.3L341.5 45.1z"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.0.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill="#FFD43B" d="M341.5 45.1C337.4 37.1 329.1 32 320.1 32C311.1 32 302.8 37.1 298.7 45.1L225.1 189.3L65.2 214.7C56.3 216.1 48.9 222.4 46.1 231C43.3 239.6 45.6 249 51.9 255.4L166.3 369.9L141.1 529.8C139.7 538.7 143.4 547.7 150.7 553C158 558.3 167.6 559.1 175.7 555L320.1 481.6L464.4 555C472.4 559.1 482.1 558.3 489.4 553C496.7 547.7 500.4 538.8 499 529.8L473.7 369.9L588.1 255.4C594.5 249 596.7 239.6 593.9 231C591.1 222.4 583.8 216.1 574.8 214.7L415 189.3L341.5 45.1z"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.0.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill="#FFD43B" d="M341.5 45.1C337.4 37.1 329.1 32 320.1 32C311.1 32 302.8 37.1 298.7 45.1L225.1 189.3L65.2 214.7C56.3 216.1 48.9 222.4 46.1 231C43.3 239.6 45.6 249 51.9 255.4L166.3 369.9L141.1 529.8C139.7 538.7 143.4 547.7 150.7 553C158 558.3 167.6 559.1 175.7 555L320.1 481.6L464.4 555C472.4 559.1 482.1 558.3 489.4 553C496.7 547.7 500.4 538.8 499 529.8L473.7 369.9L588.1 255.4C594.5 249 596.7 239.6 593.9 231C591.1 222.4 583.8 216.1 574.8 214.7L415 189.3L341.5 45.1z"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.0.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill="#FFD43B" d="M341.5 45.1C337.4 37.1 329.1 32 320.1 32C311.1 32 302.8 37.1 298.7 45.1L225.1 189.3L65.2 214.7C56.3 216.1 48.9 222.4 46.1 231C43.3 239.6 45.6 249 51.9 255.4L166.3 369.9L141.1 529.8C139.7 538.7 143.4 547.7 150.7 553C158 558.3 167.6 559.1 175.7 555L320.1 481.6L464.4 555C472.4 559.1 482.1 558.3 489.4 553C496.7 547.7 500.4 538.8 499 529.8L473.7 369.9L588.1 255.4C594.5 249 596.7 239.6 593.9 231C591.1 222.4 583.8 216.1 574.8 214.7L415 189.3L341.5 45.1z"/></svg>
+        </div>
+        <p class="card-text">
+            Norem ipsum dolor sit amet, consectetur adipiscing elit.<br>
+            Nunc vulputate libero et velit interdum, ac aliquet odio mattis
+        </p>
+    </div>
+    </div>
+    <div class="col-md-4">
+    <div class="card p-3">
+        <h5 class="card-title">Hossam M.</h5>
+        <div class="stars mb-2">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.0.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill="#FFD43B" d="M341.5 45.1C337.4 37.1 329.1 32 320.1 32C311.1 32 302.8 37.1 298.7 45.1L225.1 189.3L65.2 214.7C56.3 216.1 48.9 222.4 46.1 231C43.3 239.6 45.6 249 51.9 255.4L166.3 369.9L141.1 529.8C139.7 538.7 143.4 547.7 150.7 553C158 558.3 167.6 559.1 175.7 555L320.1 481.6L464.4 555C472.4 559.1 482.1 558.3 489.4 553C496.7 547.7 500.4 538.8 499 529.8L473.7 369.9L588.1 255.4C594.5 249 596.7 239.6 593.9 231C591.1 222.4 583.8 216.1 574.8 214.7L415 189.3L341.5 45.1z"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.0.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill="#FFD43B" d="M341.5 45.1C337.4 37.1 329.1 32 320.1 32C311.1 32 302.8 37.1 298.7 45.1L225.1 189.3L65.2 214.7C56.3 216.1 48.9 222.4 46.1 231C43.3 239.6 45.6 249 51.9 255.4L166.3 369.9L141.1 529.8C139.7 538.7 143.4 547.7 150.7 553C158 558.3 167.6 559.1 175.7 555L320.1 481.6L464.4 555C472.4 559.1 482.1 558.3 489.4 553C496.7 547.7 500.4 538.8 499 529.8L473.7 369.9L588.1 255.4C594.5 249 596.7 239.6 593.9 231C591.1 222.4 583.8 216.1 574.8 214.7L415 189.3L341.5 45.1z"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.0.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill="#FFD43B" d="M341.5 45.1C337.4 37.1 329.1 32 320.1 32C311.1 32 302.8 37.1 298.7 45.1L225.1 189.3L65.2 214.7C56.3 216.1 48.9 222.4 46.1 231C43.3 239.6 45.6 249 51.9 255.4L166.3 369.9L141.1 529.8C139.7 538.7 143.4 547.7 150.7 553C158 558.3 167.6 559.1 175.7 555L320.1 481.6L464.4 555C472.4 559.1 482.1 558.3 489.4 553C496.7 547.7 500.4 538.8 499 529.8L473.7 369.9L588.1 255.4C594.5 249 596.7 239.6 593.9 231C591.1 222.4 583.8 216.1 574.8 214.7L415 189.3L341.5 45.1z"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.0.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill="#FFD43B" d="M341.5 45.1C337.4 37.1 329.1 32 320.1 32C311.1 32 302.8 37.1 298.7 45.1L225.1 189.3L65.2 214.7C56.3 216.1 48.9 222.4 46.1 231C43.3 239.6 45.6 249 51.9 255.4L166.3 369.9L141.1 529.8C139.7 538.7 143.4 547.7 150.7 553C158 558.3 167.6 559.1 175.7 555L320.1 481.6L464.4 555C472.4 559.1 482.1 558.3 489.4 553C496.7 547.7 500.4 538.8 499 529.8L473.7 369.9L588.1 255.4C594.5 249 596.7 239.6 593.9 231C591.1 222.4 583.8 216.1 574.8 214.7L415 189.3L341.5 45.1z"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.0.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill="#FFD43B" d="M341.5 45.1C337.4 37.1 329.1 32 320.1 32C311.1 32 302.8 37.1 298.7 45.1L225.1 189.3L65.2 214.7C56.3 216.1 48.9 222.4 46.1 231C43.3 239.6 45.6 249 51.9 255.4L166.3 369.9L141.1 529.8C139.7 538.7 143.4 547.7 150.7 553C158 558.3 167.6 559.1 175.7 555L320.1 481.6L464.4 555C472.4 559.1 482.1 558.3 489.4 553C496.7 547.7 500.4 538.8 499 529.8L473.7 369.9L588.1 255.4C594.5 249 596.7 239.6 593.9 231C591.1 222.4 583.8 216.1 574.8 214.7L415 189.3L341.5 45.1z"/></svg>
+        </div>
+        <p class="card-text">
+            Norem ipsum dolor sit amet, consectetur adipiscing elit.<br>
+            Nunc vulputate libero et velit interdum, ac aliquet odio mattis.
+        </p>
+    </div>
+    </div>
+    <div class="col-md-4">
+    <div class="card p-3">
+        <h5 class="card-title">Zeina Osama</h5>
+        <div class="stars mb-2">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.0.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill="#FFD43B" d="M341.5 45.1C337.4 37.1 329.1 32 320.1 32C311.1 32 302.8 37.1 298.7 45.1L225.1 189.3L65.2 214.7C56.3 216.1 48.9 222.4 46.1 231C43.3 239.6 45.6 249 51.9 255.4L166.3 369.9L141.1 529.8C139.7 538.7 143.4 547.7 150.7 553C158 558.3 167.6 559.1 175.7 555L320.1 481.6L464.4 555C472.4 559.1 482.1 558.3 489.4 553C496.7 547.7 500.4 538.8 499 529.8L473.7 369.9L588.1 255.4C594.5 249 596.7 239.6 593.9 231C591.1 222.4 583.8 216.1 574.8 214.7L415 189.3L341.5 45.1z"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.0.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill="#FFD43B" d="M341.5 45.1C337.4 37.1 329.1 32 320.1 32C311.1 32 302.8 37.1 298.7 45.1L225.1 189.3L65.2 214.7C56.3 216.1 48.9 222.4 46.1 231C43.3 239.6 45.6 249 51.9 255.4L166.3 369.9L141.1 529.8C139.7 538.7 143.4 547.7 150.7 553C158 558.3 167.6 559.1 175.7 555L320.1 481.6L464.4 555C472.4 559.1 482.1 558.3 489.4 553C496.7 547.7 500.4 538.8 499 529.8L473.7 369.9L588.1 255.4C594.5 249 596.7 239.6 593.9 231C591.1 222.4 583.8 216.1 574.8 214.7L415 189.3L341.5 45.1z"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.0.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill="#FFD43B" d="M341.5 45.1C337.4 37.1 329.1 32 320.1 32C311.1 32 302.8 37.1 298.7 45.1L225.1 189.3L65.2 214.7C56.3 216.1 48.9 222.4 46.1 231C43.3 239.6 45.6 249 51.9 255.4L166.3 369.9L141.1 529.8C139.7 538.7 143.4 547.7 150.7 553C158 558.3 167.6 559.1 175.7 555L320.1 481.6L464.4 555C472.4 559.1 482.1 558.3 489.4 553C496.7 547.7 500.4 538.8 499 529.8L473.7 369.9L588.1 255.4C594.5 249 596.7 239.6 593.9 231C591.1 222.4 583.8 216.1 574.8 214.7L415 189.3L341.5 45.1z"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.0.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill="#FFD43B" d="M341.5 45.1C337.4 37.1 329.1 32 320.1 32C311.1 32 302.8 37.1 298.7 45.1L225.1 189.3L65.2 214.7C56.3 216.1 48.9 222.4 46.1 231C43.3 239.6 45.6 249 51.9 255.4L166.3 369.9L141.1 529.8C139.7 538.7 143.4 547.7 150.7 553C158 558.3 167.6 559.1 175.7 555L320.1 481.6L464.4 555C472.4 559.1 482.1 558.3 489.4 553C496.7 547.7 500.4 538.8 499 529.8L473.7 369.9L588.1 255.4C594.5 249 596.7 239.6 593.9 231C591.1 222.4 583.8 216.1 574.8 214.7L415 189.3L341.5 45.1z"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.0.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill="#FFD43B" d="M341.5 45.1C337.4 37.1 329.1 32 320.1 32C311.1 32 302.8 37.1 298.7 45.1L225.1 189.3L65.2 214.7C56.3 216.1 48.9 222.4 46.1 231C43.3 239.6 45.6 249 51.9 255.4L166.3 369.9L141.1 529.8C139.7 538.7 143.4 547.7 150.7 553C158 558.3 167.6 559.1 175.7 555L320.1 481.6L464.4 555C472.4 559.1 482.1 558.3 489.4 553C496.7 547.7 500.4 538.8 499 529.8L473.7 369.9L588.1 255.4C594.5 249 596.7 239.6 593.9 231C591.1 222.4 583.8 216.1 574.8 214.7L415 189.3L341.5 45.1z"/></svg>
+        </div>
+        <p class="card-text">
+            Norem ipsum dolor sit amet, consectetur adipiscing elit.<br>
+            Nunc vulputate libero et velit interdum, ac aliquet odio mattis.
+        </p>
+    </div>
+</div>
+</div> 
+</section>
+<section>
+    <div class="social"style="background-color:f3f4f5">
+        <footer class="bg-light py-5">
+    <div class="container">
+    <div class="row text-center text-md-start">
+    <div class="col-md-4 mb-4 mb-md-0">
+        <br>
+        <h6 class="fw-bold text-black">Address</h6>
+        <p class="mb-0 text-black">158 Green Terrace<br>Cairo, Egypt</p>
+    </div>
+    <div class="col-md-4 mb-4 mb-md-0 text-center">
+        <h5 class="fw-bold"style="color:#ff6600;font-size:40px ;">CreatiVibe</h5>
+        <div class="text-black">
+        <div class="stars mb-2">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.0.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill="#FFD43B" d="M341.5 45.1C337.4 37.1 329.1 32 320.1 32C311.1 32 302.8 37.1 298.7 45.1L225.1 189.3L65.2 214.7C56.3 216.1 48.9 222.4 46.1 231C43.3 239.6 45.6 249 51.9 255.4L166.3 369.9L141.1 529.8C139.7 538.7 143.4 547.7 150.7 553C158 558.3 167.6 559.1 175.7 555L320.1 481.6L464.4 555C472.4 559.1 482.1 558.3 489.4 553C496.7 547.7 500.4 538.8 499 529.8L473.7 369.9L588.1 255.4C594.5 249 596.7 239.6 593.9 231C591.1 222.4 583.8 216.1 574.8 214.7L415 189.3L341.5 45.1z"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.0.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill="#FFD43B" d="M341.5 45.1C337.4 37.1 329.1 32 320.1 32C311.1 32 302.8 37.1 298.7 45.1L225.1 189.3L65.2 214.7C56.3 216.1 48.9 222.4 46.1 231C43.3 239.6 45.6 249 51.9 255.4L166.3 369.9L141.1 529.8C139.7 538.7 143.4 547.7 150.7 553C158 558.3 167.6 559.1 175.7 555L320.1 481.6L464.4 555C472.4 559.1 482.1 558.3 489.4 553C496.7 547.7 500.4 538.8 499 529.8L473.7 369.9L588.1 255.4C594.5 249 596.7 239.6 593.9 231C591.1 222.4 583.8 216.1 574.8 214.7L415 189.3L341.5 45.1z"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.0.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill="#FFD43B" d="M341.5 45.1C337.4 37.1 329.1 32 320.1 32C311.1 32 302.8 37.1 298.7 45.1L225.1 189.3L65.2 214.7C56.3 216.1 48.9 222.4 46.1 231C43.3 239.6 45.6 249 51.9 255.4L166.3 369.9L141.1 529.8C139.7 538.7 143.4 547.7 150.7 553C158 558.3 167.6 559.1 175.7 555L320.1 481.6L464.4 555C472.4 559.1 482.1 558.3 489.4 553C496.7 547.7 500.4 538.8 499 529.8L473.7 369.9L588.1 255.4C594.5 249 596.7 239.6 593.9 231C591.1 222.4 583.8 216.1 574.8 214.7L415 189.3L341.5 45.1z"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.0.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill="#FFD43B" d="M341.5 45.1C337.4 37.1 329.1 32 320.1 32C311.1 32 302.8 37.1 298.7 45.1L225.1 189.3L65.2 214.7C56.3 216.1 48.9 222.4 46.1 231C43.3 239.6 45.6 249 51.9 255.4L166.3 369.9L141.1 529.8C139.7 538.7 143.4 547.7 150.7 553C158 558.3 167.6 559.1 175.7 555L320.1 481.6L464.4 555C472.4 559.1 482.1 558.3 489.4 553C496.7 547.7 500.4 538.8 499 529.8L473.7 369.9L588.1 255.4C594.5 249 596.7 239.6 593.9 231C591.1 222.4 583.8 216.1 574.8 214.7L415 189.3L341.5 45.1z"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.0.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill="#FFD43B" d="M341.5 45.1C337.4 37.1 329.1 32 320.1 32C311.1 32 302.8 37.1 298.7 45.1L225.1 189.3L65.2 214.7C56.3 216.1 48.9 222.4 46.1 231C43.3 239.6 45.6 249 51.9 255.4L166.3 369.9L141.1 529.8C139.7 538.7 143.4 547.7 150.7 553C158 558.3 167.6 559.1 175.7 555L320.1 481.6L464.4 555C472.4 559.1 482.1 558.3 489.4 553C496.7 547.7 500.4 538.8 499 529.8L473.7 369.9L588.1 255.4C594.5 249 596.7 239.6 593.9 231C591.1 222.4 583.8 216.1 574.8 214.7L415 189.3L341.5 45.1z"/></svg>
+        </div>
+        <br>
+        <br>
+        <div class="fa">
+            <svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" fill="currentColor" class="bi bi-facebook" viewBox="0 0 16 16">
+                <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/>
+            </svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-instagram" viewBox="0 0 16 16">
+                <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/>
+            </svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-twitter" viewBox="0 0 16 16">
+                <path d="M5.026 15c6.038 0 9.341-5.003 9.341-9.334q.002-.211-.006-.422A6.7 6.7 0 0 0 16 3.542a6.7 6.7 0 0 1-1.889.518 3.3 3.3 0 0 0 1.447-1.817 6.5 6.5 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.32 9.32 0 0 1-6.767-3.429 3.29 3.29 0 0 0 1.018 4.382A3.3 3.3 0 0 1 .64 6.575v.045a3.29 3.29 0 0 0 2.632 3.218 3.2 3.2 0 0 1-.865.115 3 3 0 0 1-.614-.057 3.28 3.28 0 0 0 3.067 2.277A6.6 6.6 0 0 1 .78 13.58a6 6 0 0 1-.78-.045A9.34 9.34 0 0 0 5.026 15"/>
+            </svg>
+        </div>
+        </div>
+        
+        <div class="d-flex justify-content-center gap-3">
+            <i class="bi bi-facebook"></i>
+            <i class="bi bi-instagram"></i>
+            <i class="bi bi-twitter"></i>
+        </div>
+    </div>
+    <div class="col-md-4 text-md-end">
+        <br>
+        <h6 class="fw-bold text-black">Contact Us</h6>
+        <p class="mb-0 text-black">T. 01174548355</p>
+        <p class="mb-0 text-black">M. contact@Creativibe.com</p>
+    </div>
+    </div>
+    </div>
+</section>
+</body>
+</html>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
